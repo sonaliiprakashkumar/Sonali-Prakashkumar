@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Profile Card Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Student Profile Card Generator</h1>
+
+  <div class="container">
+    
+    <form id="profileForm">
+      <input type="text" id="name" placeholder="Name" required />
+      <input type="text" id="department" placeholder="Department" required />
+      <input type="text" id="year" placeholder="Year" required />
+      <input type="text" id="skills" placeholder="Skills (comma separated)" required />
+      <input type="url" id="photo" placeholder="Profile Photo URL" required />
+      <button type="submit">Profile generate</button>
+    </form>
+
+    
+    <div class="preview">
+      <h2>Profile Preview</h2>
+      <div id="cardPreview"></div>
+    </div>
+  </div>
+
+  
+  <div class="saved">
+    <h2>Saved Profiles</h2>
+    <ul id="profileList"></ul>
+  </div>
+
+  <script src="demo.js"></script>
+</body>
+</html>
